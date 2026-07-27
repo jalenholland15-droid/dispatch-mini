@@ -124,4 +124,4 @@ this one, not just producing a percentage.
 =======
 # dispatch-mini
 LLM structured-extraction pipeline with an automated evaluation harness — fictional emergency-call transcripts, Pydantic schemas, and field-level accuracy scoring. Educational only.
->>>>>>> ad94b9450c93cf811a98d199f887ad55ba9df2b9
+
