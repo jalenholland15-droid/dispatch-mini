@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DispatchAssist Mini — LLM Structured Extraction + Eval Harness
 
 **Educational project only. Not connected to any real emergency service and
@@ -120,3 +121,7 @@ this one, not just producing a percentage.
 - A larger evaluation set (20+ scenarios) with adversarial cases
   (contradictory info, background noise, info revealed late)
 - Semantic (not exact-match) scoring for open-ended fields like hazards
+=======
+# dispatch-mini
+LLM structured-extraction pipeline with an automated evaluation harness — fictional emergency-call transcripts, Pydantic schemas, and field-level accuracy scoring. Educational only.
+>>>>>>> ad94b9450c93cf811a98d199f887ad55ba9df2b9
