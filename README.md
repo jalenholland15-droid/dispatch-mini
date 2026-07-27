@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # DispatchAssist Mini — LLM Structured Extraction + Eval Harness
 
 **Educational project only. Not connected to any real emergency service and
